@@ -1,10 +1,10 @@
 Welcome to the git-moving wiki!
 
+Todo
 
-Ideas:
-- install language tokenizer
+## install language tokenizer
 
-- fix diff algorithm thusly, with a model of characters that is normalized to spans
+## fix diff algorithm thusly, with a model of characters that is normalized to spans
 
 two passes for each animation
 - we have a conceptual model of each char in: order, x, y, color, character
